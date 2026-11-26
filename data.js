@@ -17,6 +17,8 @@ const CATS=[
 /* ---------- WEB DEVELOPMENT PROJECTS ----------
    featured:1 = also shown on the home page.  url = link opened by the arrow button. */
 const WEB=[
+
+{title: "PROPVERSE",type: "Real Estate Platform",tech: ["React", "Vite", "JavaScript", "CSS"],img: "propverse",url: "YOUR_LIVE_WEBSITE_URL",featured: 1},
 {title:"Tranza Elegance",type:"E-commerce website",tech:["HTML","CSS","JavaScript","Bootstrap"],img:"tranza",url:"https://sundasafnan-14.github.io/Trenza-Elegance/",featured:1},
 {title:"LegalHelper.pk",type:"Lawyer/Legal Professional Platform",tech:["Next.js","React","TypeScript","Tailwind CSS"],img:"legalhelper",url:"https://legalhelper-pk.vercel.app/",featured:1},
 {title:"Rabia's Portfolio",type:"Portfolio Website",tech:["HTML","CSS","JavaScript","Bootstrap"],img:"rabia",url:"https://sundasafnan-14.github.io/Rabia-Portfolio/"},
