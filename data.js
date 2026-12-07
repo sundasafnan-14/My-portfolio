@@ -21,6 +21,8 @@ const WEB=[
 {title: "PROPVERSE",type: "Real Estate Platform",tech: ["React", "Vite", "JavaScript", "CSS"],img: "propverse", url:"https://propverse-foug-two.vercel.app/",featured: 1},
 {title:"Tranza Elegance",type:"E-commerce website",tech:["HTML","CSS","JavaScript","Bootstrap"],img:"tranza",url:"https://sundasafnan-14.github.io/Trenza-Elegance/",featured:1},
 {title:"LegalHelper.pk",type:"Lawyer/Legal Professional Platform",tech:["Next.js","React","TypeScript","Tailwind CSS"],img:"legalhelper",url:"https://legalhelper-pk.vercel.app/",featured:1},
+{title: "Naya Bazaar",type: "3D Grocery Shopping Experience",tech: ["React", "Vite", "Three.js", "React Three Fiber", "JavaScript"],img: "naya-bazaar",url: "https://naya-bazaar-3cp7.vercel.app/",featured: 1},
+{title: "KonnectHer",type: "Women Empowerment & Development Platform",tech: ["HTML", "CSS", "JavaScript"],img: "konnecther",url: "https://konnecther.vercel.app/",featured: 1},   
 {title:"Rabia's Portfolio",type:"Portfolio Website",tech:["HTML","CSS","JavaScript","Bootstrap"],img:"rabia",url:"https://sundasafnan-14.github.io/Rabia-Portfolio/"},
 {title:"Blood Donation Portal \u{1FA78}",type:"Healthcare / Social Impact",tech:["HTML","CSS","JavaScript","Bootstrap"],img:"blood-donation",url:"https://sundasafnan-14.github.io/BloodLife/",featured:1},
 {title:"A F S A R \u00C9",type:"Perfume Brand Website",tech:["HTML","CSS","JavaScript","Bootstrap"],img:"afsare",url:"https://sundasafnan-14.github.io/AFSARE/"}];
